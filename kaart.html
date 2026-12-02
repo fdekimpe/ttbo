@@ -7,59 +7,60 @@
 	<style>
 		/*achtergrond van de pagina*/
 		body{
-		background-image: url(afbeeldingen/sneeuw-zwolle.jpg);
-		background-size:cover;
+			background-image: url(afbeeldingen/sneeuw-zwolle.jpg);
+			background-size:cover;
+			font-family: Arial;
+			font-family:Caveat;
 		}
 		/*vormgeving van de kaart*/
 		#kaart {
-		position:relative;
-		margin:auto;
-		margin-top:50px;
+			position:relative;
+			margin:auto;
+			margin-top:50px;
 
-		width: 800px;
-		height: 550px;
-
-		background-image: url(afbeeldingen/Windesheim.jpg);
-		background-repeat: no-repeat;
-		background-position: center center;
-		background-color: transparent;
-		border:white 5px solid;
-
-		font-family:Caveat;
-		text-shadow: yellow 0px 0px 10px;
-		box-shadow: rgba(0,0,0,0.8) 5px 15px 10px;
-
-		transition:all 0.5s;
+			width: 800px;
+			height: 550px;
+	
+			background-image: url(afbeeldingen/Windesheim.jpg);
+			background-repeat: no-repeat;
+			background-position: center center;
+			background-color: transparent;
+			border:white 5px solid;
+	
+			text-shadow: yellow 0px 0px 10px;
+			box-shadow: rgba(0,0,0,0.8) 5px 15px 10px;
+	
+			transition:all 0.5s;
 		}
 		
 		/*vormgeving van de titel*/
 		#groet-titel
 		{
-		text-align:center;
+			text-align:center;
 		}
 		
 		/*vomrgeving van de extra afbeelding*/
 		#groet-afbeelding{
-		width:100%;
-		height:auto;
+			width:100%;
+			height:auto;
 		}
 
 		/*vormgeveing van de website-link*/
 		#knop{
-		position: absolute;
-		background-color:white;
-		padding: 10px;
-		bottom: -60px;
-		left:10px;
+			position: absolute;
+			background-color:white;
+			padding: 10px;
+			bottom: -60px;
+			left:10px;
 		}
 
 		/* aanpassingen door het muis-over effect */
 		#kaart:hover{
-		transform:rotate(10deg) scale(1.1);
+			transform:rotate(10deg) scale(1.1);
 		}
 
 		#kaart:hover #groet-afbeelding{
-		transform:rotate(-15deg)
+			transform:rotate(-15deg)
 		}	
 	</style>
 </head>
